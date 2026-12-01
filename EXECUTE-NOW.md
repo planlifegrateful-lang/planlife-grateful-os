@@ -1,3 +1,5 @@
+> **HISTORICAL RECORD — NOT A LIVE STATUS SOURCE (December 1, 2026):** The Whop $19 checkout and Buffer connection details in this file were recorded in October 2026. They have not been re-verified. Do not use the historical Whop checkout as a current sales link or assume any channel/automation is active. Verify the current Gumroad/Payhip listing, checkout, payout status and publishing connections in the live accounts before executing.
+
 # EXECUTE NOW — Make Plan Life Grateful Come to Life
 
 **Date locked:** 2026-10-04  
