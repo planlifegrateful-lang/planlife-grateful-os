@@ -1,94 +1,80 @@
 # Plan Life Grateful OS — MASTER CONTROL PLANE
 
-**Islamic Gratitude Operating System → Content Factory → Revenue Autopilot**
+**Planning, content operations, distribution readiness and revenue tracking.**
 
-This is the single source of truth. Every product, every pipeline, every revenue path lives here.
+This repository is the documentation control plane for the Plan Life Grateful ecosystem. It is not proof that an external checkout, payout account, social channel, or scheduled automation is currently active.
+
+> [!WARNING]
+> **Historical status warning — December 1, 2026.** The Whop $19 checkout and Buffer channel details below were recorded in October 2026. They have not been re-verified in their external services during this repository maintenance. Do not use the historical Whop URL as the current checkout, do not assume the listed social channels are connected, and do not claim that scheduled automations are running without checking the live accounts. Verify the active Gumroad/Payhip listing, payment status, and publishing channels before using any sales CTA.
 
 ---
 
-## LIVE RIGHT NOW (2026-10-04 — LOCKED)
+## Historical operating snapshot — October 4–15, 2026
 
-| Layer | Status | Link |
-|-------|--------|------|
-| **Whop cash register** | LIVE — $19 one-time | [Checkout](https://whop.com/checkout/ch_T70dt1eBZWMWABb/) · [Product](https://whop.com/limitless-ugc/grateful-habit-os) |
-| **Buffer distribution** | Template + idea queued | YouTube **Charles** connected · TikTok **hustleguru46** DISCONNECTED |
-| **Product** | Grateful Habit OS | Instant Notion-ready markdown pack + tracker |
-| **grateful-life-plan** | **10/10 COMPLETE** | 30-day calendar + language bank + 6 UGC scripts + quick-start |
+The original operating plan used a Whop $19 Grateful Habit OS offer, Buffer distribution, YouTube channel "Charles", and TikTok channel "hustleguru46". Those details are retained below as historical project records only.
 
-**ONLY Checkout URL (use this in every caption, pin, bio, DM):**  
+**Historical Whop checkout (do not treat as current):**
 https://whop.com/checkout/ch_T70dt1eBZWMWABb/
 
-**Price lock:** $19 one-time. No $47, no bundles until first confirmed sale + payout clears.
+**Historical price note:** $19 one-time. This was an earlier offer and is not a current price confirmation.
 
----
-
-## Dual pipeline (Buffer + Whop)
+## Content and distribution architecture
 
 ```
-Suno track / Grateful language script
+Suno track / approved script
         ↓
-CapCut / suno-video-factory (export Reel)
+suno-video-factory / shorts-autopilot
         ↓
-Buffer idea + template (grateful caption + $19 checkout CTA)
+Human review: claims, rights, captions, final video
         ↓
-YouTube (Charles)  OR  TikTok (reconnect hustleguru46)
+Approved platform draft
         ↓
-Traffic → Whop $19 Grateful Habit OS → Instant access
+Verified active storefront checkout
+        ↓
+Clicks → orders → cleared payouts (measure separately)
 ```
 
-### Buffer blockers (do these, then auto-post is unblocked)
-1. **Reconnect TikTok** `hustleguru46` in Buffer — currently disconnected.
-2. Drop the next 15-45s CapCut export URL → queue to YouTube **Charles** with the live template.
-3. Plan limit: 1 private post template (already used — UPDATE it, never create a second).
+### Distribution rules
 
----
+1. Verify each platform connection in the live publishing account before scheduling.
+2. Keep content in draft until a human has reviewed it.
+3. Use the current storefront checkout only after opening it and confirming the correct product, price, delivery file, and payment setup.
+4. Record published URLs, clicks, orders, refunds, and cleared payouts separately.
+5. Never label views or clicks as revenue.
 
-## Live Product Map
+## Product and repository map
 
-| Product | Repo | Status | Revenue Path | Next Action |
-|---------|------|--------|--------------|-------------|
-| **Grateful Habit OS** | [grateful-life-plan](https://github.com/planlifegrateful-lang/grateful-life-plan) | **WHOP LIVE $19** | [Checkout](https://whop.com/checkout/ch_T70dt1eBZWMWABb/) | Daily short → pin checkout |
-| **Suno Video Factory** | [suno-video-factory](https://github.com/planlifegrateful-lang/suno-video-factory) | Active | Feeds Buffer | Wire webhook on next video |
-| **AI Creator OS** | [ai-creator-os](https://github.com/planlifegrateful-lang/ai-creator-os) | Ready | Upsell later | Keep off primary CTA |
-| **UGC Business OS** | [Ugc-business-os](https://github.com/planlifegrateful-lang/Ugc-business-os) | SQLite ops | Approval gate | Export → Buffer |
-| **Temu AffCoin Machine** | [temu-affcoin-machine](https://github.com/planlifegrateful-lang/temu-affcoin-machine) | Affiliate | Separate | Keep off this pack |
-| **Planlife Agent0** | [Planlife-agent0-openmanus](https://github.com/planlifegrateful-lang/Planlife-agent0-openmanus) | Video pipeline | Unify with factory | |
-| **Otto Server** | [otto-server-wow](https://github.com/planlifegrateful-lang/otto-server-wow) | Dashboard | Ops | |
+| Asset | Repository | Role | Current external status |
+|---|---|---|---|
+| Grateful Habit / planning products | [grateful-life-plan](https://github.com/planlifegrateful-lang/grateful-life-plan) | Product content and campaign assets | External listing must be verified |
+| Suno Video Factory | [suno-video-factory](https://github.com/planlifegrateful-lang/suno-video-factory) | Music-to-video and content operations | Source repository inspected |
+| AI Creator OS | [ai-creator-os](https://github.com/planlifegrateful-lang/ai-creator-os) | Creator product assets | Listing and sales status unverified |
+| UGC Business OS | [Ugc-business-os](https://github.com/planlifegrateful-lang/Ugc-business-os) | UGC operations and approvals | Runtime/database status unverified |
+| Temu AffCoin Machine | [temu-affcoin-machine](https://github.com/planlifegrateful-lang/temu-affcoin-machine) | Separate affiliate workflow | Account and program status unverified |
+| Planlife Agent0 | [Planlife-agent0-openmanus](https://github.com/planlifegrateful-lang/Planlife-agent0-openmanus) | Agent/video experiments | Runtime status unverified |
+| Otto Server | [otto-server-wow](https://github.com/planlifegrateful-lang/otto-server-wow) | Operations dashboard | Deployment status unverified |
+| Short-form content pipeline | [shorts-autopilot](https://github.com/planlifegrateful-lang/shorts-autopilot) | Script, render, draft publishing | Source repository inspected |
+| Content generation | [content-factory](https://github.com/planlifegrateful-lang/content-factory) | Script and audio-to-video generation | Source repository inspected |
 
----
+## Automation status
 
-## Whop SKU (Limitless UGC)
+The October 4 records listed four scheduled automations. Their present enabled state and next-run times are **unverified**. Check the live automation dashboard before relying on them.
 
-- **Title:** Grateful Habit OS
-- **Price:** $19 one-time
-- **Delivery:** Instant access + Notion-ready pack
-- **CTA everywhere:** Get Grateful Habit OS — $19
-- **Refund:** 7-day planlifegrateful@gmail.com
+## Kill switch and recovery
 
----
+1. Disable the specific automation in the automation dashboard.
+2. Pause or unschedule pending posts in the publishing platform.
+3. Revoke or rotate an exposed token through the provider's official controls.
+4. Preserve repository history and logs before removing or replacing workflows.
 
-## Automations Status (refreshed 2026-10-04)
+## Operating principles
 
-- MONEY MOVE 1 (Daily Content → $19): LIVE, next 08:00 CT
-- MASTER OPERATOR Daily Command Center: LIVE, next 06:00 CT
-- MONEY MOVE 2 Weekly Cash Path: LIVE, next Mon 07:00 CT
-- SYSTEMS UPGRADE Weekly: LIVE, next Mon 07:30 CT
-
-All other schedules either disabled or event-triggered.
-
----
-
-## Kill Switch (under 60 seconds)
-
-1. Open Automations list → set is_enabled=false on any schedule_id or task.
-2. Buffer: unschedule all posts in queue.
-3. Pause Outlook triage + IFTTT webhook if needed.
-
----
-
-## Core Principle (never change)
-
-Every quote becomes a **daily operating system**. Pair with life area + concrete action + spoken grateful language (shukr).
+- One source of truth for project documentation; no duplicated product claims.
+- Keep historical evidence separate from current verification.
+- No fabricated reviews, earnings, customer results, religious citations, or product features.
+- Human approval before live publishing.
+- Reconcile orders and cleared payouts before reporting revenue.
+- Prefer free/local workflows; do not introduce paid services or trials without approval.
 
 **May Allah make us among those who are constantly grateful.**  
 اللهم اجعلنا من الشاكرين
