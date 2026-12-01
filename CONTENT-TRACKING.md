@@ -1,3 +1,5 @@
+> **HISTORICAL RECORD — NOT A LIVE STATUS SOURCE (December 1, 2026):** The Whop $19 checkout and Buffer connection details in this file were recorded in October 2026. They have not been re-verified. Do not use the historical Whop checkout as a current sales link or assume any channel/automation is active. Verify the current Gumroad/Payhip listing, checkout, payout status and publishing connections in the live accounts before executing.
+
 # CONTENT-TRACKING.md — Plan Life Grateful
 
 Track every published piece. Update after each post.
@@ -9,6 +11,6 @@ Track every published piece. Update after each post.
 
 **Rules**
 - Only record verified sales.
-- Always use checkout: https://whop.com/checkout/ch_T70dt1eBZWMWABb/
+- Use only the checkout URL verified in the active storefront immediately before publishing. The historical Whop checkout in this repository is archived and must not be used.
 - Note any policy flags or reach anomalies.
 - Never claim a post is live without platform-returned URL/ID.
