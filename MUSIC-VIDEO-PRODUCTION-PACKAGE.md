@@ -1,7 +1,14 @@
 # MUSIC VIDEO PRODUCTION PACKAGE
-**Status:** Ready to execute immediately  
-**Goal:** Generate tracks → make vertical music videos → drive traffic to $19 Grateful Habit OS  
-**Live Checkout:** https://whop.com/checkout/ch_T70dt1eBZWMWABb/
+
+> **ARCHIVED — December 2, 2026 (editorial refresh, local copy — not pushed to GitHub).**
+> This file prescribes a retired cash path (the Whop $19 Grateful Habit OS checkout) and must
+> **not** be followed as live instructions. The 5-song table and Suno prompt blocks below are
+> still reusable content; the execution steps are archived.
+
+**Status:** ARCHIVED
+**Goal (archived):** Was: Generate tracks → make vertical music videos → drive traffic to the
+$19 Grateful Habit OS checkout. Music distribution is **UNVERIFIED** — no music listing exists
+on Payhip yet (album price still Karim's call; $10 suggested, not decided).
 
 ---
 
@@ -15,7 +22,7 @@
 | 04 | Pressure Makes Diamonds | 140 | Dark cinematic trap, grit + triumph | P2 |
 | 05 | Start Today | 136 | Uplifting motivational trap | P2 |
 
-Full lyrics live in: `ummah-anthems-pack/Lyrics/`  
+Full lyrics live in: `ummah-anthems-pack/Lyrics/`
 Full Suno prompts live in: `ummah-anthems-pack/Suno-Prompts/MASTER-SUNO-PROMPTS.txt`
 
 ---
@@ -61,37 +68,30 @@ Follow the exact system in `suno-video-factory/capcut/EASY-MODE.md`:
 5. Add two big text lines:
    - Hook at 0.5s
    - Peak line at 8–15s (use grateful language or track key phrase)
-6. End card last 3–4s:
-   ```
-   [Track Name]
-   Grateful Habit OS — $19
-   ```
+6. End card last 3–4s — track name only. **No price and no checkout on end cards until a
+   live, verified Payhip listing exists.**
 7. Export: 1080×1920 · 30fps · High · MP4
 
 **Recommended text for Track 01:**
 - Hook: “Don’t Give Up”
 - Peak: “Alhamdulillah for this difficulty — ease is already written”
-- End: “Grateful Habit OS $19”
+- End: track name only (no price, no checkout)
 
 ---
 
-## STEP 3 — POST / QUEUE
+## STEP 3 — POST / QUEUE (ARCHIVED — do not follow as written)
 
-- Upload to YouTube Charles (Buffer idea already created)
-- Pin comment with exact checkout: https://whop.com/checkout/ch_T70dt1eBZWMWABb/
-- Caption must include the checkout URL
-
-Two Buffer ideas already live:
-1. Pure language short (Stress → Ease)
-2. Music + language short (Don’t Give Up under grateful language)
+Post by hand to the verified channels. The caption carries the verified store link only — no
+checkout is pinned until a live, verified Payhip listing exists. No Buffer queue, no pinned
+checkout, no channel name is prescribed here; channel and scheduler states are UNVERIFIED.
 
 ---
 
-## FAST BATCH ORDER (ASAP)
+## FAST BATCH ORDER (ARCHIVED — the generation steps remain reusable)
 
 1. Generate Track 01 in Suno (15 min)
 2. Make 1× 15–20s vertical video in CapCut (7 min)
-3. Post / queue with pin (5 min)
+3. Post by hand with the verified store link in the caption (5 min)
 4. Repeat for Track 02 and 03 same day if energy allows
 
 Total time for first video: under 30 minutes once you start.
@@ -103,4 +103,5 @@ Total time for first video: under 30 minutes once you start.
 - CapCut system: https://github.com/planlifegrateful-lang/suno-video-factory/tree/main/capcut
 - Control Plane: this repo
 
-**Execute Track 01 now.** Everything else is ready.
+**The Suno prompts and 5-song table above remain reusable. The execution steps in this file
+are archived — do not follow them as live instructions.**

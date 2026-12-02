@@ -1,7 +1,8 @@
 # Master Index — Plan Life Grateful Ecosystem
 
-**Last reconciled:** 2026-12-01  
-**Status legend:** VERIFIED IN REPOSITORY / HISTORICAL / UNVERIFIED / BLOCKED  
+**Last reconciled:** 2026-12-02 (editorial refresh — local copy, not pushed to GitHub; no live
+status was verified in this refresh)
+**Status legend:** VERIFIED IN REPOSITORY / HISTORICAL / UNVERIFIED / BLOCKED / NOT FOUND
 **Priority:** P0 (cash) / P1 (distribution) / P2 (operations)
 
 > [!WARNING]
@@ -9,13 +10,13 @@
 
 | Asset | Type | Repository / location | Evidence status | Priority | Next action |
 |---|---|---|---|---|---|
-| Gumroad storefront | Storefront | External account | UNVERIFIED in this GitHub task | P0 | Open current product, checkout, delivery file, price and payout settings |
-| Payhip storefront | Storefront | External account | UNVERIFIED in this GitHub task | P0 | Verify active product, checkout and delivery |
+| Gumroad storefront | Storefront | External account | **BLOCKED per the Nov 30 owner order** | P0 | Do not use; no action unless Karim lifts the block |
+| Payhip storefront | Storefront | External account — https://payhip.com/Taqwastore | UNVERIFIED in this task — no payment method connected; checkout and payouts not verified | P0 | Verify active product, checkout and delivery in the live account (owner: connect Stripe first) |
 | Historical Whop Grateful Habit OS | Product | Old Whop checkout retained in repository history | HISTORICAL — do not use as current CTA | Archive | Keep for audit only |
 | Grateful Life Plan | Product assets | [grateful-life-plan](https://github.com/planlifegrateful-lang/grateful-life-plan) | VERIFIED IN REPOSITORY | P0 | Match current storefront listing to actual files |
 | Suno Video Factory | Content pipeline | [suno-video-factory](https://github.com/planlifegrateful-lang/suno-video-factory) | VERIFIED IN REPOSITORY | P1 | Fix CI and confirm production runtime before claiming live |
-| Shorts Autopilot | Video and publishing pipeline | [shorts-autopilot](https://github.com/planlifegrateful-lang/shorts-autopilot) | VERIFIED IN REPOSITORY | P1 | Run CI; keep drafts and approval gates |
-| Content Factory | Script and video generation | [content-factory](https://github.com/planlifegrateful-lang/content-factory) | VERIFIED IN REPOSITORY | P1 | Verify Actions availability and API secret before script generation |
+| Shorts Autopilot | Video and publishing pipeline | shorts-autopilot (no such repo) | **NOT FOUND** — no repo of that name exists in the account (verified Dec 1 against the full 61-repo list); nearest match is the `openshorts` fork | P1 | Karim says where Shorts Autopilot lives or whether it is a new build |
+| Content Factory | Script and video generation | [content-factory](https://github.com/planlifegrateful-lang/content-factory) | **UNVERIFIED** — not inspected in the Dec 1 audit (outside the 16-repo scope) | P1 | Verify Actions availability and API secret before script generation |
 | Ummah Anthems | Music catalog | [ummah-anthems](https://github.com/planlifegrateful-lang/ummah-anthems) | VERIFIED IN REPOSITORY | P1 | Verify rights, source audio and final release metadata |
 | AI Creator OS | Creator product | [ai-creator-os](https://github.com/planlifegrateful-lang/ai-creator-os) | VERIFIED IN REPOSITORY | P2 | Confirm deliverables and current listing before promotion |
 | UGC Business OS | Operations system | [Ugc-business-os](https://github.com/planlifegrateful-lang/Ugc-business-os) | Repository exists; runtime unverified | P2 | Verify database and approval workflow before use |
@@ -31,3 +32,5 @@
 - Keep human review before public posting.
 - Measure visits, clicks, orders, refunds and cleared payouts separately.
 - Update this index only with a timestamp and evidence source.
+- Never list a storefront as current until its checkout and payout status are verified live
+  with a date.

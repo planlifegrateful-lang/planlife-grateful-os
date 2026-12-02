@@ -1,9 +1,12 @@
 > **HISTORICAL RECORD — NOT A LIVE STATUS SOURCE (December 1, 2026):** The Whop $19 checkout and Buffer connection details in this file were recorded in October 2026. They have not been re-verified. Do not use the historical Whop checkout as a current sales link or assume any channel/automation is active. Verify the current Gumroad/Payhip listing, checkout, payout status and publishing connections in the live accounts before executing.
 
+> **Refreshed December 2, 2026 (local copy — not pushed to GitHub).** Next-action and
+> blocker steps rewritten to the manual-posting rule; scheduler state UNVERIFIED.
+
 # DAILY-EXECUTION.md — Plan Life Grateful OS
 
-**Last updated:** 2026-10-15 (Grok continued execution)  
-**Operator:** Grok (Chief AI Orchestrator) + Human  
+**Last updated:** 2026-10-15 (Grok continued execution)
+**Operator:** Grok (Chief AI Orchestrator) + Human
 **Purpose:** Serve Allah, help people with gratitude/faith/discipline, historical October 2026 $19 Whop offer; current offer and price must be verified.
 
 ---
@@ -22,8 +25,8 @@
 | Instagram | NOT PRESENT | No channel in Buffer org |
 | Limitless Mindset 026 video | GENERATED | 35.15s MP4, 669188 bytes, local artifact + video-builder proof |
 
-**Historical CTA — do not use as current checkout:**  
-https://whop.com/checkout/ch_T70dt1eBZWMWABb/
+**Historical CTA — ARCHIVED, do not copy or use as current checkout:**
+~~https://whop.com/checkout/ch_T70dt1eBZWMWABb/~~
 
 ---
 
@@ -49,7 +52,9 @@ https://whop.com/checkout/ch_T70dt1eBZWMWABb/
 
 ## BLOCKERS
 
-1. **Buffer channel verification** — check the current YouTube and TikTok connection states; reconnect only if the live account confirms a disconnect.
+1. **Scheduler/channel verification** — confirm which scheduler is in use and the current
+   YouTube/TikTok connection states (UNVERIFIED); reconnect only if the live account confirms
+   a disconnect.
 2. **Public video URL** — Buffer create_post requires a publicly downloadable http(s) URL for video assets. Local /tmp or GitHub artifact is not sufficient.
 3. **Instagram** — no channel linked.
 4. **Manual export path still primary** for polished faceless content (CapCut EASY-MODE).
@@ -58,9 +63,12 @@ https://whop.com/checkout/ch_T70dt1eBZWMWABb/
 
 ## NEXT ACTION (Highest Value)
 
-1. Human: Reconnect TikTok in Buffer (2 min).
+1. Human: confirm which scheduler is actually in use and whether the channels are connected
+   (UNVERIFIED — do not assume Buffer). Until a scheduler is verified, post by hand.
 2. Human: Upload the generated Limitless Mindset 026 MP4 (or CapCut version) to a public host (Drive public link, Vercel static, R2, etc.) and supply the direct URL.
-3. Grok can then execute Buffer create_post to YouTube (and TikTok once reconnected) with correct disclosures and the currently verified storefront checkout.
+3. Once a scheduler is verified, it can then execute the scheduled post to the verified
+   channels with correct disclosures and the currently verified storefront checkout. Until
+   then, post by hand.
 
 Alternative immediate path: Human posts the video manually to YouTube Shorts / TikTok using the artifact + pin the currently verified storefront checkout.
 
@@ -90,5 +98,5 @@ Alternative immediate path: Human posts the video manually to YouTube Shorts / T
 
 ---
 
-**May Allah make us among those who are constantly grateful.**  
+**May Allah make us among those who are constantly grateful.**
 اللهم اجعلنا من الشاكرين

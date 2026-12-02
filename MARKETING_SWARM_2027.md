@@ -1,5 +1,9 @@
 > **HISTORICAL RECORD — NOT A LIVE STATUS SOURCE (December 1, 2026):** The Whop $19 checkout and Buffer connection details in this file were recorded in October 2026. They have not been re-verified. Do not use the historical Whop checkout as a current sales link or assume any channel/automation is active. Verify the current Gumroad/Payhip listing, checkout, payout status and publishing connections in the live accounts before executing.
 
+> **Refreshed December 2, 2026 (local copy — not pushed to GitHub):** offer, checkout and
+> distribution lines rewritten to the current Payhip / manual-posting rules. All live-state
+> claims are marked UNVERIFIED.
+
 # Plan Life Grateful 2027 — Marketing Agent Swarm
 
 **Purpose:** turn existing Plan Life Grateful assets into a coordinated, measurable marketing operation. This is an implementation specification, not a claim that every agent or integration is already running.
@@ -11,9 +15,12 @@ Do not keep generating plans. Inspect the current state, choose one bottleneck, 
 ## Current baseline to verify before execution
 
 The existing control-plane README records:
-- Offer: **Grateful Habit OS**, $19 one-time.
-- Checkout: Whop checkout URL already documented in the control-plane README.
-- Distribution path: video asset → Buffer queue/template → YouTube; TikTok account `hustleguru46` was recorded disconnected.
+- Offer: **Grateful Habit OS**, $19 one-time — **HISTORICAL / ARCHIVED.** This was the
+  October 2026 offer; it is not the current cash path.
+- Checkout: Payhip storefront https://payhip.com/Taqwastore — **UNVERIFIED** until Karim
+  confirms checkout and payouts. The store cannot take payments until Stripe connects.
+- Distribution path: video asset → manual posting to verified channels; scheduler and channel
+  states **UNVERIFIED**.
 - UGC Business OS has an evidence register, content queue, risk scanner, human approval gate, export packages, and operational report.
 - OpenManus pipeline describes local video generation; Otto dashboard and optional n8n are documented as orchestration components.
 
@@ -58,7 +65,8 @@ Use the existing OpenManus/video-factory assets where available.
 - Return the exact artifact path/URL and test result; never report a render from a prompt alone.
 
 ### Agent 6 — Distribution & Scheduling Agent
-Inspect Buffer and other authorized publishing connectors.
+Inspect the current scheduler / native studios and other authorized publishing connectors
+(**UNVERIFIED** — confirm which scheduler is in use).
 - Confirm target account identity and current authorization.
 - Validate media format, link, caption, disclosure, and duplicate campaign ID.
 - Schedule/publish only when authorized and supported.
@@ -113,7 +121,8 @@ Use the existing tools in this order where available:
 1. Existing content queue / SQLite UGC Business OS for evidence, risk review, approval, and export.
 2. Existing video-generation pipeline for actual media artifacts.
 3. n8n for triggers, routing, retries, duplicate checks, and status logging **only after inspecting the real instance and credentials**.
-4. Buffer or a verified platform connector for distribution.
+4. The current scheduler or a verified platform connector for distribution (**UNVERIFIED** —
+   confirm which scheduler is in use).
 5. Provider analytics and checkout records for measurement.
 6. A shared project ledger as the source of truth.
 

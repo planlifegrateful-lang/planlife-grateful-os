@@ -7,14 +7,19 @@ This repository is the documentation control plane for the Plan Life Grateful ec
 > [!WARNING]
 > **Historical status warning — December 1, 2026.** The Whop $19 checkout and Buffer channel details below were recorded in October 2026. They have not been re-verified in their external services during this repository maintenance. Do not use the historical Whop URL as the current checkout, do not assume the listed social channels are connected, and do not claim that scheduled automations are running without checking the live accounts. Verify the active Gumroad/Payhip listing, payment status, and publishing channels before using any sales CTA.
 
+> **Refreshed December 2, 2026 (local copy — not pushed to GitHub).** The historical checkout
+> link below is now marked archived. The Shorts Autopilot and Content Factory rows were
+> corrected to match the Dec 1 audit (Shorts Autopilot: no such repo; Content Factory: not
+> inspected). No live status was verified in this refresh.
+
 ---
 
 ## Historical operating snapshot — October 4–15, 2026
 
 The original operating plan used a Whop $19 Grateful Habit OS offer, Buffer distribution, YouTube channel "Charles", and TikTok channel "hustleguru46". Those details are retained below as historical project records only.
 
-**Historical Whop checkout (do not treat as current):**
-https://whop.com/checkout/ch_T70dt1eBZWMWABb/
+**Historical Whop checkout — ARCHIVED, do not copy or use as a sales link:**
+~~https://whop.com/checkout/ch_T70dt1eBZWMWABb/~~ (archived Dec 2, 2026 — retained for audit only)
 
 **Historical price note:** $19 one-time. This was an earlier offer and is not a current price confirmation.
 
@@ -53,8 +58,8 @@ Clicks → orders → cleared payouts (measure separately)
 | Temu AffCoin Machine | [temu-affcoin-machine](https://github.com/planlifegrateful-lang/temu-affcoin-machine) | Separate affiliate workflow | Account and program status unverified |
 | Planlife Agent0 | [Planlife-agent0-openmanus](https://github.com/planlifegrateful-lang/Planlife-agent0-openmanus) | Agent/video experiments | Runtime status unverified |
 | Otto Server | [otto-server-wow](https://github.com/planlifegrateful-lang/otto-server-wow) | Operations dashboard | Deployment status unverified |
-| Short-form content pipeline | [shorts-autopilot](https://github.com/planlifegrateful-lang/shorts-autopilot) | Script, render, draft publishing | Source repository inspected |
-| Content generation | [content-factory](https://github.com/planlifegrateful-lang/content-factory) | Script and audio-to-video generation | Source repository inspected |
+| Short-form content pipeline | shorts-autopilot (no such repo) | Script, render, draft publishing | **NOT FOUND** — no repo of that name exists (Dec 1 audit); nearest match is the `openshorts` fork |
+| Content generation | [content-factory](https://github.com/planlifegrateful-lang/content-factory) | Script and audio-to-video generation | **UNVERIFIED** — not inspected in the Dec 1 audit |
 
 ## Automation status
 
@@ -76,5 +81,5 @@ The October 4 records listed four scheduled automations. Their present enabled s
 - Reconcile orders and cleared payouts before reporting revenue.
 - Prefer free/local workflows; do not introduce paid services or trials without approval.
 
-**May Allah make us among those who are constantly grateful.**  
+**May Allah make us among those who are constantly grateful.**
 اللهم اجعلنا من الشاكرين
